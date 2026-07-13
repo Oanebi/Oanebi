@@ -11,6 +11,8 @@
 I'm a Geology graduate who transitioned into software development, learning through a project-based, problem-solving approach. Every system, design, and architecture I ship is one I've crafted and understand myself, I also use AI as a tool to move faster along the way.
 
 - 🎓 Background in Geology, now building a career in software development
+- 🚀 Learn2Earn Fellow
+- 📚 Learning through 01-edu's project-based, peer-driven program
 - 💻 Currently working with **Go** and **Python**, with an open mind toward learning new languages as needed
 - 🧠 I learn by building and solving real problems rather than following tutorials passively
 - 🌍 Based in Benue State, Nigeria (for now)
