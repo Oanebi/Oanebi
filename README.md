@@ -14,6 +14,11 @@ I learn by building real projects, understanding how systems work, and solving p
 - 🌍 Based in Nigeria.
 
 ---
+## 🌐 My Portfolio
+
+Explore my projects, technical skills, and software development journey.
+
+**[Visit My Portfolio ↗](https://anebi-blessing-oyiwodu-portfolio.onrender.com)**
 
 ### 🛠️ Technologies & Tools
 
