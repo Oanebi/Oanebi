@@ -8,10 +8,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anebiblessingoyiwodu1">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://inventory-audit-1.onrender.com/">
-    <img src="https://img.shields.io/badge/Portfolio-Inventory%20%26%20Audit-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Inventory & Audit"/>
   </a>
 </p>
 
