@@ -1,19 +1,3 @@
-<h1 align="center">Hi, I'm Anebi Blessing Oyiwodu 👋</h1>
-
-<p align="center">
-  <strong>Geologist | AI-Native Full-Stack Engineer</strong>
-  <br>
-  Passionate About Building Practical Digital Solutions
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/anebiblessingoyiwodu1">
-  </a>
-  <a href="https://inventory-audit-1.onrender.com/">
-  </a>
-</p>
-
----
 
 ### 🌱 About Me
 
