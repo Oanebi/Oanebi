@@ -1,8 +1,19 @@
-\<h1 align="center">Hi, I'm Anebi Blessing Oyiwodu 👋\</h1>
+<h1 align="center">Hi, I'm Anebi Blessing Oyiwodu 👋</h1>
 
-\<p align="center">
-&#x20; \<b>Geologist | AI-Native Full-Stack Engineer | Building Practical Digital Solutions\</b>
-\</p>
+<p align="center">
+  <strong>Geologist | AI-Native Full-Stack Engineer</strong>
+  <br>
+  Passionate About Building Practical Digital Solutions
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/anebiblessingoyiwodu1">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://inventory-audit-1.onrender.com/">
+    <img src="https://img.shields.io/badge/Portfolio-Inventory%20%26%20Audit-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Inventory & Audit"/>
+  </a>
+</p>
 
 ---
 
@@ -26,15 +37,36 @@ I learn by building real projects, understanding how systems work, and solving p
 
 **Programming Languages**
 
-\<p>   \<img src="[https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge\&logo=go\&logoColor=white)" alt="Go"/>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3"/> \</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
 
 **Frameworks & Libraries**
 
-\<p>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React"/>   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js"/>   \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" alt="Express.js"/>   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS"/> \</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+</p>
+
+**Databases**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+</p>
 
 **Tools & Platforms**
 
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \<img src="[https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)" alt="Render"/> \</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
+</p>
 
 ---
 
@@ -44,32 +76,38 @@ I learn by building real projects, understanding how systems work, and solving p
 
 A full-stack business management application designed to help small and growing businesses organize and manage their daily operations.
 
-**The Problem I'm Addressing**
+**💡 The Problem I'm Addressing**
 
 Many small businesses struggle with inventory tracking, sales records, customer credit management, expense monitoring, and staff accountability.
 
 I'm building a centralized solution to make these processes more organized, accessible, and transparent.
 
-**Key Features**
+**✨ Key Features**
 
-- Inventory and stock management.
-- Sales and transaction tracking.
-- Customer credit management.
-- Staff management and access control.
-- Expense and asset tracking.
-- Business auditing and accountability.
-- Business dashboard and reporting.
-- Customizable business settings and themes.
+- 📦 Inventory and stock management.
+- 💰 Sales and transaction tracking.
+- 👥 Customer credit management.
+- 🔐 Staff management and access control.
+- 📊 Expense and asset tracking.
+- 🧾 Business auditing and accountability.
+- 📈 Business dashboard and reporting.
+- ⚙️ Customizable business settings and themes.
 
-**Technology Stack**
+**🛠️ Technology Stack**
 
 React · JavaScript · Node.js · Express.js · PostgreSQL · Tailwind CSS
 
-**Project Status:** Actively developing, testing, and improving.
+**🚧 Project Status:** Actively developing, testing, and improving.
 
-\<p>   \<a href="[https://inventory-audit-1.onrender.com/](https://inventory-audit-1.onrender.com/)">     \<img src="[https://img.shields.io/badge/Live_Demo-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Live_Demo-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)" alt="Live Demo on Render"/>   \</a> \</p>
+<p>
+  <a href="https://inventory-audit-1.onrender.com/">
+    <img src="https://img.shields.io/badge/Explore_Live_Application-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Explore Inventory & Audit"/>
+  </a>
+</p>
 
-🔗 **Live Application:** [https://inventory-audit-1.onrender.com/](https://inventory-audit-1.onrender.com/)
+🔗 **Live Application:** https://inventory-audit-1.onrender.com/
+
+---
 
 #### 2. Go & Python Learning Projects — 🚧 Ongoing
 
@@ -87,27 +125,27 @@ Exploring programming fundamentals and developing practical solutions through pr
 
 ### 📌 What I'm Currently Focused On
 
-- Building and improving full-stack applications.
-- Deepening my understanding of Go and Python.
-- Exploring AI-native software development workflows.
-- Improving software architecture and database design.
-- Developing applications that solve practical business problems.
+- 🚀 Building and improving full-stack applications.
+- 💻 Deepening my understanding of Go and Python.
+- 🤖 Exploring AI-native software development workflows.
+- 🏗️ Improving software architecture and database design.
+- 🌍 Developing applications that solve practical business problems.
 
 ---
 
 ### 📫 Let's Connect
 
-\<p>
-&#x20; \<a href="[https://www.linkedin.com/in/anebiblessingoyiwodu1](https://www.linkedin.com/in/anebiblessingoyiwodu1)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:blessingoyiwodu2020\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/anebiblessingoyiwodu1">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:blessingoyiwodu2020@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learning, building, experimenting, and turning ideas into practical digital solutions.\</i>
-\</p>
+<p align="center">
+  <i>Learning, building, experimenting, and turning ideas into practical digital solutions.</i>
+</p>
